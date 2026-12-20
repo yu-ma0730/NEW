@@ -1,0 +1,8 @@
+{
+  "name": "marketing",
+  "displayName": "マーケティング",
+  "version": "1.3.0",
+  "description": "SNS投稿作成チームとAPI・MCP接続チーム（どちらも統括＋2人）をまとめたマーケティング用プラグイン",
+  "author": { "name": "yu-ma0730" },
+  "keywords": ["marketing", "sns", "mcp", "api"]
+}
